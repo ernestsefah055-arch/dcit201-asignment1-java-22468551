@@ -9,7 +9,7 @@ public class MoMoWallet {
     private double withdrawnToday;
     private int transactionCount;
 
-    public MoMoWallet(String ownerName, String phoneNumber, String pin, double balance) {
+    public MoMoWallet(String ownerName, String phoneNumber, String pin) {
         if (ownerName == null || ownerName.isEmpty()) {
             throw new IllegalArgumentException("ownerName cannot be empty");
         }
