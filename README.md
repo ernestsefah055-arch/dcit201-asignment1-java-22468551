@@ -30,4 +30,11 @@ Also, if the balance were public, an external code could arbitrarily drain or se
 'getRegistrationNumber()' cannot override 'getRegistrationNumber()' in 'Vehicle'; overridden method is final
 Why this happens: Vehicle.getRegistrationNumber() is declared final, which locks its implementation so no 
 subclass can replace it. That guarantees registration numbers stay consistent across every vehicle type and 
-prevents subclasses from accidentally spoofing or altering an identifier.
+
+
+POLYMORPHISM
+Compile-time polymorphism (overloading): Payroll.calculateBonus(Employee) and Payroll.calculateBonus(Employee, double) 
+
+Run-time polymorphism (overriding): calculatePay(), getRole(), and toString()
+
+Why roles still print correctly in Employee[]: The array only limits what the compiler allows you to call. Each slot still holds a real subclass object (HourlyEmployee, CommissionEmployee, Intern), and Employee.toString() calls getRole() and calculatePay() dynamically, so the subclass versions run.
