@@ -1,3 +1,5 @@
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
+
 public class Taxi extends Vehicle {
     private static final int TAXI_CAPACITY = 4;
     private final boolean airConditioned;

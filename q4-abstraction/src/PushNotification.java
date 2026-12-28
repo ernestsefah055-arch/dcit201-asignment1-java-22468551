@@ -1,3 +1,5 @@
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
+
 public class PushNotification extends Notification {
     public PushNotification(String recipient, String message) {
         super(recipient, message);

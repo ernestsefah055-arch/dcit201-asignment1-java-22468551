@@ -2,8 +2,7 @@
 Name: Agyapong Ernest Sefah
 
 Student Id:22468551
-Link to my repository;https://github.com/ernestsefah055-arch/dcit201-asignment1-java-22468551.git
-
+Link to my repository;https://github.com/ernestsefah055-arch/dcit201-assignment1-java-22468551.git
 For the encapsulation, there are no setters because a 
 setter will let outside code bypass every business rule in the wallet:
 1.Negative, zero, NaN, or infinite balances could be injected directly.

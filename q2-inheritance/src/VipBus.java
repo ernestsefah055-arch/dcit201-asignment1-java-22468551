@@ -1,3 +1,5 @@
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
+
 public class VipBus extends IntercityBus {
     private final boolean hasWifi;
 

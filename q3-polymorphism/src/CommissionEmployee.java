@@ -1,3 +1,5 @@
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
+
 public class CommissionEmployee extends Employee {
     private final double salesTotal;
     private final double commissionRate;

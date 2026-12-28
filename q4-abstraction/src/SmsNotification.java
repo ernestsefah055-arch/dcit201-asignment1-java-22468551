@@ -1,3 +1,5 @@
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
+
 public class SmsNotification extends Notification implements Schedulable {
     private static final int SEGMENT_SIZE = 160;
     private static final double COST_PER_SEGMENT = 0.05;

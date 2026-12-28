@@ -1,3 +1,5 @@
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
+
 public class HourlyEmployee extends Employee {
     private static final double REGULAR_HOURS_CAP = 160.0;
     private static final double OVERTIME_MULTIPLIER = 1.5;

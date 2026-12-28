@@ -1,3 +1,5 @@
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
+
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {

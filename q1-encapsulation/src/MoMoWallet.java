@@ -1,3 +1,5 @@
+
+// Name: Ernest Sefah Agyapong | Student ID: 22468551 | Question 1
 import java.util.Locale;
 
 public class MoMoWallet {
@@ -55,7 +57,7 @@ public class MoMoWallet {
     }
 
     public boolean transfer(MoMoWallet to, double amount, String pin) {
-        if (to == null ||to==this|| to.phoneNumber.equals(this.phoneNumber)) {
+        if (to == null || to == this || to.phoneNumber.equals(this.phoneNumber)) {
             return false;
         }
         if (!isValidAmount(amount) || pin == null || !this.pin.equals(pin)) {
