@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/dcit201-asignment1-java-22468551.iml" filepath="$PROJECT_DIR$/.idea/dcit201-asignment1-java-22468551.iml" />
+      <module fileurl="file://$PROJECT_DIR$/q1-encapsulation/q1-encapsulation.iml" filepath="$PROJECT_DIR$/q1-encapsulation/q1-encapsulation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/q2-inheritance/q2-inheritance.iml" filepath="$PROJECT_DIR$/q2-inheritance/q2-inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/q3-polymorphism/q3-polymorphism.iml" filepath="$PROJECT_DIR$/q3-polymorphism/q3-polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/q4-abstraction/q4-abstraction.iml" filepath="$PROJECT_DIR$/q4-abstraction/q4-abstraction.iml" />
+    </modules>
+  </component>
+</project>
